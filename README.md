@@ -6,6 +6,8 @@ ask about your live system, get Connext product guidance, or do both in one
 conversation. This repository hosts CLI downloads and tracks bug reports,
 feature requests, and questions.
 
+[User Guide](docs/v0.1.0/README.md)
+
 ## Download the CLI
 
 The standalone CLI runs on macOS and Linux (Intel/AMD 64-bit and ARM64) and Windows x64.
