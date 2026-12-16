@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+  <title id="title">How rtiai connects AI to Connext DDS</title>
+  <desc id="description">By default, the rtiai CLI manages local Run-Time Expert and launches Terminal Chat. Chat and external clients can connect to Run-Time Expert over local MCP to inspect Connext DDS. Chat can separately connect to Connext AI over remote MCP for product guidance. Optionally, Chat and compatible external MCP clients can reach Run-Time Expert on another host over remote MCP through an HTTPS gateway you configure and secure. The gateway forwards requests to RTE's local MCP endpoint.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eaf1fa"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#526580"/>
+    </marker>
+    <marker id="mcp-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#0c7490"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #142744; }
+      .heading { font-size: 24px; font-weight: 700; }
+      .name { font-size: 19px; font-weight: 700; }
+      .detail { font-size: 14px; fill: #435873; }
+      .label { font-size: 14px; font-weight: 600; fill: #435873; }
+      .mcp-label { fill: #07617a; }
+      .card { fill: #fff; stroke: #bdcce0; }
+      .line { fill: none; stroke: #526580; stroke-width: 2; marker-end: url(#arrow); }
+      .control { stroke-dasharray: 6 5; }
+      .mcp { stroke: #0c7490; stroke-width: 3; marker-end: url(#mcp-arrow); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="618" rx="22" fill="url(#background)" stroke="#d4dfed"/>
+  <text class="heading" x="48" y="48">How rtiai connects AI to Connext DDS</text>
+  <text class="label" x="946" y="48" text-anchor="end">Default local setup</text>
+
+  <path class="line control" d="M381 116H173V202"/>
+  <path class="line control" d="M619 116H827V202"/>
+  <path class="line mcp" d="M292 240H708"/>
+  <path class="line mcp" d="M619 386H660V308H749V278"/>
+  <path class="line mcp" d="M173 278V348"/>
+  <path class="line" d="M827 278V348"/>
+
+  <rect class="card" x="381" y="80" width="238" height="72" rx="14"/>
+  <rect class="card" x="54" y="202" width="238" height="76" rx="14"/>
+  <rect x="708" y="202" width="238" height="76" rx="14" fill="#dff5f8" stroke="#77bac9"/>
+  <rect class="card" x="54" y="348" width="238" height="76" rx="14"/>
+  <rect class="card" x="381" y="348" width="238" height="76" rx="14"/>
+  <rect class="card" x="708" y="348" width="238" height="76" rx="14"/>
+
+  <g text-anchor="middle">
+    <text class="name" x="500" y="110">rtiai CLI</text>
+    <text class="detail" x="500" y="132">Setup and lifecycle</text>
+    <text class="name" x="173" y="234">Terminal Chat</text>
+    <text class="detail" x="173" y="256">Included with rtiai</text>
+    <text class="name" x="827" y="234">Run-Time Expert</text>
+    <text class="detail" x="827" y="256">Live system inspection</text>
+    <text class="name" x="173" y="380">Connext AI</text>
+    <text class="detail" x="173" y="402">RTI product knowledge</text>
+    <text class="name" x="500" y="380">External MCP client</text>
+    <text class="detail" x="500" y="402">Codex, Claude Code, or your own</text>
+    <text class="name" x="827" y="380">Connext DDS system</text>
+    <text class="detail" x="827" y="402">Configured live sources</text>
+    <text class="label" x="277" y="104">Launches</text>
+    <text class="label" x="723" y="104">Manages</text>
+    <text class="label mcp-label" x="500" y="226">Local MCP</text>
+    <text class="label mcp-label" x="704" y="329">Local MCP</text>
+  </g>
+  <text class="label mcp-label" x="186" y="318">Remote MCP</text>
+  <text class="label" x="840" y="318">Observes</text>
+
+  <rect x="34" y="453" width="932" height="140" rx="16" fill="#f3f8fc" stroke="#bdcce0"/>
+  <text class="name" x="54" y="484">Remote RTE (optional)</text>
+  <text class="detail" x="946" y="484" text-anchor="end">You configure and secure the gateway</text>
+
+  <path class="line mcp" d="M292 544H381"/>
+  <path class="line mcp" d="M619 544H708"/>
+  <rect class="card" x="54" y="516" width="238" height="56" rx="12"/>
+  <rect class="card" x="381" y="516" width="238" height="56" rx="12"/>
+  <rect x="708" y="516" width="238" height="56" rx="12" fill="#dff5f8" stroke="#77bac9"/>
+  <g text-anchor="middle">
+    <text class="name" x="173" y="540">Terminal Chat</text>
+    <text class="detail" x="173" y="559">or an external MCP client</text>
+    <text class="name" x="500" y="551">HTTPS gateway</text>
+    <text class="name" x="827" y="551">RTE on another host</text>
+    <text class="label mcp-label" x="336" y="532">over HTTPS</text>
+    <text class="label mcp-label" x="336" y="516">Remote MCP</text>
+    <text class="label mcp-label" x="663" y="532">Local MCP</text>
+  </g>
+</svg>
