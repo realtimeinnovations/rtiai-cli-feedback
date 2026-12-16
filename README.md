@@ -1,6 +1,10 @@
 # RTI AI CLI — Releases and Feedback
 
-Use `rtiai` to inspect and troubleshoot DDS systems with Run-Time Expert (RTE), or to ask Connext AI questions from your terminal with RTI AI Chat. This repository is where RTI publishes CLI downloads and tracks bug reports, feature requests, and questions.
+Use `rtiai` to inspect and troubleshoot running Connext DDS systems with
+**Connext Run-Time Expert (RTE)**. Use the built-in **Terminal Chat** to
+ask about your live system, get Connext product guidance, or do both in one
+conversation. This repository hosts CLI downloads and tracks bug reports,
+feature requests, and questions.
 
 ## Download the CLI
 
@@ -30,7 +34,7 @@ If RTI’s tap lists `rtiai`, run the following commands on macOS or Linux. If t
 
 ```sh
 brew tap realtimeinnovations/tap
-brew install rtiai
+brew install realtimeinnovations/tap/rtiai
 ```
 
 ### Manual installation
@@ -41,10 +45,24 @@ Run `rtiai --version` to verify the installation. To check for updates, run `rti
 
 ## Get started
 
-Run `rtiai setup` and choose RTE, Chat, or both.
+Run `rtiai setup` and choose **RTE**, **Chat**, or **Both** (the default).
+If your model provider requires an API key, set its environment variable
+before setup so the wizard can list available models. For example, OpenAI
+uses `OPENAI_API_KEY`. Keep the variable set when running RTE or Chat.
 
-- **Run-Time Expert** lets AI tools inspect your DDS system. Set `CONNEXT_CLOUD_API_KEY` to your RTI Cloud service-account key in the shell where you run `rtiai rte start`. Startup prints the MCP endpoint for connecting your tools. Use `rtiai rte status` to check connections and `rtiai rte stop` to stop RTE.
-- **RTI AI Chat** connects to the experts you select during setup. Choose your model provider and set its API-key environment variable if required. Run `rtiai chat` to start a conversation. You can use Chat with Connext AI on its own or connect it to RTE.
+- **Inspect DDS from Terminal Chat:** Choose **Both**. Sign in to Connext AI
+  when prompted, choose a model, and add your DDS sources. Run
+  `rtiai rte start`, then `rtiai chat`. Try asking “Which DDS participants
+  can you see?”
+- **Use another MCP client:** Choose **RTE**. Run `rtiai rte start` and
+  connect your client to the Model Context Protocol (MCP) endpoint it prints.
+  Use `rtiai rte status` to check connections and `rtiai rte stop` to stop RTE.
+- **Get Connext product guidance:** Choose **Chat** and configure a model
+  that supports streaming and tool calling. Terminal Chat connects to
+  [Connext MCP](https://ai.rti.com/connext-mcp) using your Connext AI sign-in.
+  To use it without RTE, set `chat.mcp.rte.enabled` to `false` and
+  `chat.mcp.connextAi.enabled` to `true` in `~/.rti/ai/rtiai.yaml`, then run
+  `rtiai chat`.
 
 Run `rtiai --help` to explore commands or `rtiai doctor` to check your setup.
 
